@@ -1,39 +1,39 @@
 {
-  "updated_at_utc": "2026-12-18T17:58:04.849469+00:00",
+  "updated_at_utc": "2026-12-22T19:47:53.778687+00:00",
   "interval": "5min",
   "symbols": {
     "TSLA": {
-      "price": 390.02,
-      "ema9": 390.9545,
-      "ema21": 390.5373,
-      "rsi14": 50.36,
+      "price": 392.46,
+      "ema9": 392.2445,
+      "ema21": 391.5815,
+      "rsi14": 60.46,
       "signal": "BEOBACHTEN",
-      "candle_time_ny": "2026-12-18 12:50:00",
+      "candle_time_ny": "2026-12-22 14:40:00",
       "currency": "USD",
       "stale": false,
-      "checked_at_utc": "2026-12-18T17:58:04.849469+00:00"
+      "checked_at_utc": "2026-12-22T19:47:53.778687+00:00"
     },
     "NVDA": {
-      "price": 138.825,
-      "ema9": 139.1089,
-      "ema21": 138.6047,
-      "rsi14": 56.53,
+      "price": 135.505,
+      "ema9": 135.4295,
+      "ema21": 135.311,
+      "rsi14": 55.87,
       "signal": "BEOBACHTEN",
-      "candle_time_ny": "2026-12-18 12:50:00",
+      "candle_time_ny": "2026-12-22 14:40:00",
       "currency": "USD",
       "stale": false,
-      "checked_at_utc": "2026-12-18T17:58:04.849469+00:00"
+      "checked_at_utc": "2026-12-22T19:47:53.778687+00:00"
     },
     "AMD": {
-      "price": 510.285,
-      "ema9": 511.7102,
-      "ema21": 509.6397,
-      "rsi14": 55.5,
+      "price": 473.33,
+      "ema9": 473.2281,
+      "ema21": 472.1407,
+      "rsi14": 59.0,
       "signal": "BEOBACHTEN",
-      "candle_time_ny": "2026-12-18 12:50:00",
+      "candle_time_ny": "2026-12-22 14:40:00",
       "currency": "USD",
       "stale": false,
-      "checked_at_utc": "2026-12-18T17:58:04.849469+00:00"
+      "checked_at_utc": "2026-12-22T19:47:53.778687+00:00"
     }
   },
   "errors": {},
@@ -42,17 +42,17 @@
     "TSLA": {
       "consecutive_failures": 0,
       "warning_sent": false,
-      "last_success_utc": "2026-12-18T17:58:04.849469+00:00"
+      "last_success_utc": "2026-12-22T19:47:53.778687+00:00"
     },
     "NVDA": {
       "consecutive_failures": 0,
       "warning_sent": false,
-      "last_success_utc": "2026-12-18T17:58:04.849469+00:00"
+      "last_success_utc": "2026-12-22T19:47:53.778687+00:00"
     },
     "AMD": {
       "consecutive_failures": 0,
       "warning_sent": false,
-      "last_success_utc": "2026-12-18T17:58:04.849469+00:00"
+      "last_success_utc": "2026-12-22T19:47:53.778687+00:00"
     }
   },
   "notification_errors": [],
